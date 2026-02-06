@@ -1,0 +1,61 @@
+.btn {
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 5px;
+    padding: 12px 18px;
+
+}
+
+.btn1 {
+    background-color: blue;
+}
+
+.btn1:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn2 {
+    background-color: green;
+    border: 1px solid black;
+    transition: all 0.4s ease;
+}
+
+.btn2:hover {
+    background-color: lightgreen;
+    color: black;
+    transform: scale(1.1);
+}
+
+.btn3 {
+    background-color: red;
+    transition: transform 0.3s ease;
+}
+
+.btn3:hover {
+    transform: translate(-5px);
+    color: black;
+}
+
+.btn4 {
+    border-radius: 0px;
+    background-color: purple;
+    border: 1px solid white;
+    transition: all 0.3s ease;
+}
+
+.btn4:hover {
+    background-color: white;
+    color: black;
+}
+
+.btn5 {
+   background: linear-gradient(to right, orange, red);
+   transition: all 0.4s ease;
+}
+
+.btn5:hover {
+    background: linear-gradient(to right, red, orange);
+    transform: scale(1.05);
+}
